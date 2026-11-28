@@ -11,10 +11,7 @@ An automated computer-vision and metrology desktop application built in **Python
 
 ## 2-Minute Application Walkthrough
 
-> **Replace this block after uploading your video via Step 2 below:**  
-> Drag and drop your compressed `.mp4` file directly into the GitHub `README.md` editor here to embed an inline playable video, or link an unlisted YouTube walkthrough:
->
-> [![Watch the 2-Minute Demo](https://img.shields.io/badge/▶%20Watch%202--Minute%20Demo-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)]
+> [![Watch the Demo](https://img.shields.io/badge/▶%20Watch%202--Minute%20Demo-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)]
 (https://www.youtube.com/watch?v=Eu2ylCLu5y8)
 
 ---
@@ -77,5 +74,5 @@ To protect unpublished experimental datasets and ongoing peer-reviewed research 
 
 ## Author
 
-**Abbhiraj Singh** — M.Eng. Candidate in Nanomechatronics Engineering, Kyoto University of Advanced Science  
+**Abbhiraj Singh** — M.E. Student in Nanomechatronics Engineering, Kyoto University of Advanced Science  
 [LinkedIn](https://www.linkedin.com/in/abbhiraj-singh04) | [Email](mailto:abbhiraj04@gmail.com)
